@@ -1,0 +1,5 @@
+nombre: jose miguel muñoz guzman 
+codigo: 2262349
+curso: ds2
+sede: zarzal
+grupo: 51
